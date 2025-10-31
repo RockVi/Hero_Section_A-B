@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    border: 1px solid black;
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+}
+
+body {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+/* Graella general */
+#hero {
+    display: grid;
+    grid-template-areas:
+            "left left left right";
+    grid-template-columns: repeat(4, 1fr);  /* 12 columnes iguals */
+    grid-template-rows: 1fr;
+    width: 90vw;
+    height: calc(100vh - 15rem);
+    margin: 10rem auto 5rem auto;
+}
+
+/* Estils generals de secció  */
+section {
+    border-top: 2px solid black;
+}
+
+/* Left section*/
+#left_sect {
+    grid-area: left;
+    display: grid;
+    grid-template-rows: 50% 20% 30%;
+    border-right: 2px solid black;
+}
+h1 {
+    font-size: 20rem;
+    align-self: flex-end;
+    line-height: 15rem;
+}
+h2 {
+    font-size: 7rem;
+    align-self: center;
+    line-height: 6rem;
+}
+#description {
+    font-size: 2.3rem;
+    align-self: center;
+    line-height: 3.5rem;
+    width: 60vw;
+}
+strong {
+    font-weight: 600;
+}
+
+/* Right section */
+
+#right_sect {
+    grid-area: right;
+    display: grid;
+    grid-template-rows: 30% 40% 30%;
+    justify-items: center;
+    align-items: center;
+}
+#number_of_axes {
+    grid-row: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3rem;
+}
+#num_span {
+    font-size: 10rem;
+    line-height: 6rem;
+}
+#text_span {
+    font-size: 4rem;
+    line-height: 2.5rem;
+}
+#creators_container {
+    justify-content: flex-start;
+}
+ul {
+    list-style: none;  /* Treu estils default */
+}
+ul > p {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+li {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+#btns_container {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem
+}
+button  {
+    width: 100%;
+    height: 6vh;
+    font-size: 2rem;
+    cursor: pointer;
+    font-family: Amstelvar_roman;
+    font-weight: 500;
+}
+
+/* Estils particulars Botons */
+#info_btn {
+    background-color: white;
+    border: 2px solid black;
+    transition: all 0.5s ease-in-out;
+}
+#cta_btn {
+    background-color: black;
+    color: white;
+    border: none;
+    transition: all 0.5s ease-in-out;
+}
+
+#info_btn:hover {
+    background-color: #808080;
+    color: white;
+}
+#cta_btn:hover {
+    background-color: #333333;
+    border: 2px solid black;
+    color: white
+}
+
+
+

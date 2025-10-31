@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid black; */
+}
+body, html {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+#hero {
+    position: relative;  /* Necessari per posicionar vectors i contingut superposats */
+}
+
+/* Capa de vectors */
+
+#vectors {
+    position: absolute;
+    top: -50px;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    /* Disposició interna */
+    display: grid;
+    grid-template-areas:
+        "top_left top_right"
+        "btm_left btm_right";
+}
+
+#top_left_vector {
+    grid-area: top_left;
+    justify-self: start;
+}
+#top_right_vector {
+    grid-area: top_right;
+    justify-self: end;
+}
+#btm_right_vector {
+    grid-area: btm_right;
+    justify-self: end;
+}
+#btm_left_vector {
+    grid-area: btm_left;
+    justify-self: start;
+}
+
+/* Capa de contingut */
+
+#content {
+    position: absolute;
+    width: 100vw;
+    height: 90vh;
+    color: black;
+    z-index: 1;
+    /* Disposició interna */
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+h1 {
+    font-size: 20rem;
+    line-height: 15rem;
+    font-weight: 400;
+}
+h2{
+    font-size: 7rem;
+    line-height: 4rem;
+    font-weight: 400;
+}
+p {
+    font-size: 2.2rem;
+    line-height: 3.5rem;
+    width: 60vw;
+}
+ital {  /* element inventat del DOM per text itàlic*/
+    font-weight: 600;
+    font-family: Amstelvar_roman;
+}
+button {
+    height:9rem;
+    width: 28rem;
+    font-size: 3rem;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    font-family: Amstelvar_roman;
+    font-weight: 600;
+    /* Posicionament central del text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Imatge de fons */
+    background-image: url(../IMG/CTA_btn.png);
+    background-repeat: no-repeat;
+    background-size: fit;
+    background-position: top center;
+}
+button:hover {
+    background-image: url(../IMG/CTA_btn_hover.png);
+    color: white;
+}
+

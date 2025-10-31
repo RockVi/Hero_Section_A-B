@@ -1,0 +1,15 @@
+@font-face {
+    font-family: Amstelvar_roman;
+    src:url(../FONTS/Amstelvar-Roman[GRAD\,XOPQ\,XTRA\,YOPQ\,YTAS\,YTDE\,YTFI\,YTLC\,YTUC\,wdth\,wght\,opsz]\ \(1\).ttf)
+}
+@font-face {
+    font-family: Amstelvar_italic;
+    src: url(../FONTS/Amstelvar-Italic[GRAD\,YOPQ\,YTAS\,YTDE\,YTFI\,YTLC\,YTUC\,wdth\,wght\,opsz].ttf);
+}
+
+/* Atribució a tots els elements */
+
+body, html {
+    font-family: Amstelvar_roman;
+    font-weight: 400;
+}
